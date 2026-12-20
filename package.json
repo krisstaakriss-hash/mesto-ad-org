@@ -1,0 +1,25 @@
+{
+  "name": "mesto-ad-org",
+  "version": "1.0.0",
+  "description": "Стартовый набор для выполнения проектной работы Место",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krisstaakriss-hash/mesto-ad-org.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/krisstaakriss-hash/mesto-ad-org/issues"
+  },
+  "homepage": "https://github.com/krisstaakriss-hash/mesto-ad-org#readme",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
